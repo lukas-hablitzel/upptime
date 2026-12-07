@@ -11,12 +11,11 @@
     "uptimeMonth": "100.00%",
     "uptimeYear": "99.26%",
     "time": 767,
-    "timeDay": 903,
-    "timeWeek": 713,
-    "timeMonth": 685,
-    "timeYear": 762,
+    "timeDay": 803,
+    "timeWeek": 752,
+    "timeMonth": 695,
+    "timeYear": 763,
     "dailyMinutesDown": {
-      "2025-12-07": 27,
       "2026-01-09": 122,
       "2026-01-11": 18,
       "2026-01-16": 31,
@@ -76,11 +75,11 @@
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "99.99%",
-    "time": 503,
-    "timeDay": 631,
-    "timeWeek": 522,
-    "timeMonth": 497,
-    "timeYear": 496,
+    "time": 504,
+    "timeDay": 522,
+    "timeWeek": 531,
+    "timeMonth": 506,
+    "timeYear": 497,
     "dailyMinutesDown": {
       "2025-12-11": 24,
       "2026-03-14": 29
@@ -92,7 +91,7 @@
     "icon": "https://icons.duckduckgo.com/ip3/rothcoaching-challenges.com.ico",
     "slug": "rothcoaching-challenges",
     "status": "down",
-    "uptime": "36.11%",
+    "uptime": "36.09%",
     "uptimeDay": "0.00%",
     "uptimeWeek": "0.00%",
     "uptimeMonth": "1.38%",
@@ -103,7 +102,8 @@
     "timeMonth": 0,
     "timeYear": 0,
     "dailyMinutesDown": {
-      "2026-12-06": 266,
+      "2026-12-07": 288,
+      "2026-12-06": 1440,
       "2026-12-05": 1440,
       "2026-12-04": 1440,
       "2026-12-03": 1440,
@@ -466,8 +466,7 @@
       "2025-12-11": 1440,
       "2025-12-10": 1440,
       "2025-12-09": 1440,
-      "2025-12-08": 1440,
-      "2025-12-07": 1440
+      "2025-12-08": 1440
     }
   },
   {
@@ -482,9 +481,9 @@
     "uptimeMonth": "100.00%",
     "uptimeYear": "99.89%",
     "time": 623,
-    "timeDay": 751,
-    "timeWeek": 549,
-    "timeMonth": 543,
+    "timeDay": 668,
+    "timeWeek": 581,
+    "timeMonth": 553,
     "timeYear": 615,
     "dailyMinutesDown": {
       "2026-04-30": 77,
@@ -503,11 +502,11 @@
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "99.99%",
-    "time": 1158,
-    "timeDay": 1244,
-    "timeWeek": 1058,
-    "timeMonth": 1029,
-    "timeYear": 1134,
+    "time": 1157,
+    "timeDay": 1386,
+    "timeWeek": 1135,
+    "timeMonth": 1049,
+    "timeYear": 1136,
     "dailyMinutesDown": {
       "2025-12-11": 24,
       "2026-03-14": 29
@@ -519,7 +518,7 @@
     "icon": "https://icons.duckduckgo.com/ip3/lukas-hablitzel.com.ico",
     "slug": "lukas-hablitzel",
     "status": "down",
-    "uptime": "30.70%",
+    "uptime": "30.68%",
     "uptimeDay": "0.00%",
     "uptimeWeek": "0.00%",
     "uptimeMonth": "1.38%",
@@ -530,7 +529,8 @@
     "timeMonth": 0,
     "timeYear": 0,
     "dailyMinutesDown": {
-      "2026-12-06": 267,
+      "2026-12-07": 288,
+      "2026-12-06": 1440,
       "2026-12-05": 1440,
       "2026-12-04": 1440,
       "2026-12-03": 1440,
@@ -893,8 +893,7 @@
       "2025-12-11": 1440,
       "2025-12-10": 1440,
       "2025-12-09": 1440,
-      "2025-12-08": 1440,
-      "2025-12-07": 1440
+      "2025-12-08": 1440
     }
   },
   {
@@ -908,11 +907,11 @@
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
-    "time": 720,
-    "timeDay": 733,
-    "timeWeek": 631,
-    "timeMonth": 602,
-    "timeYear": 640,
+    "time": 721,
+    "timeDay": 788,
+    "timeWeek": 680,
+    "timeMonth": 612,
+    "timeYear": 641,
     "dailyMinutesDown": {}
   },
   {
@@ -921,7 +920,7 @@
     "icon": "https://icons.duckduckgo.com/ip3/test4.one-squared.com.ico",
     "slug": "next-test",
     "status": "down",
-    "uptime": "40.76%",
+    "uptime": "40.74%",
     "uptimeDay": "0.00%",
     "uptimeWeek": "0.00%",
     "uptimeMonth": "1.38%",
@@ -932,7 +931,8 @@
     "timeMonth": 0,
     "timeYear": 0,
     "dailyMinutesDown": {
-      "2026-12-06": 267,
+      "2026-12-07": 288,
+      "2026-12-06": 1440,
       "2026-12-05": 1440,
       "2026-12-04": 1440,
       "2026-12-03": 1440,
@@ -1295,8 +1295,7 @@
       "2025-12-11": 1440,
       "2025-12-10": 1440,
       "2025-12-09": 1440,
-      "2025-12-08": 1440,
-      "2025-12-07": 1440
+      "2025-12-08": 1440
     }
   }
 ]
